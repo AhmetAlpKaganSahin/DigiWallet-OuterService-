@@ -1,0 +1,360 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alpka\\source\\repos\\DigiCard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC80F682-3D55-C8F8-4895-A4A9EDD49434}|\u00C7\u00F6z\u00FCm \u00D6\u011Feleri{AC80F682-3D55-C8F8-4895-A4A9EDD49434}|C:\\Users\\alpka\\source\\repos\\DigiCard\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{AC80F682-3D55-C8F8-4895-A4A9EDD49434}|\u00C7\u00F6z\u00FCm \u00D6\u011Feleri{AC80F682-3D55-C8F8-4895-A4A9EDD49434}|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|c:\\users\\alpka\\source\\repos\\digicard\\digiwallet\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|solutionrelative:digiwallet\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|c:\\users\\alpka\\source\\repos\\digicard\\digiwallet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|solutionrelative:digiwallet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|c:\\users\\alpka\\source\\repos\\digicard\\digiwallet\\migrations\\20250805121829_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|solutionrelative:digiwallet\\migrations\\20250805121829_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|c:\\users\\alpka\\source\\repos\\digicard\\digiwallet\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|solutionrelative:digiwallet\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|c:\\users\\alpka\\source\\repos\\digicard\\digiwallet\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|solutionrelative:digiwallet\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|c:\\users\\alpka\\source\\repos\\digicard\\digiwallet\\services\\implementations\\cardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|solutionrelative:digiwallet\\services\\implementations\\cardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|c:\\users\\alpka\\source\\repos\\digicard\\digiwallet\\services\\interfaces\\icardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|solutionrelative:digiwallet\\services\\interfaces\\icardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|c:\\users\\alpka\\source\\repos\\digicard\\digiwallet\\services\\interfaces\\iwalletservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|solutionrelative:digiwallet\\services\\interfaces\\iwalletservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61CA5037-B76B-418C-B03D-EC5E8FAD5DD5}|DigiCard\\DigiCard.csproj|c:\\users\\alpka\\source\\repos\\digicard\\digicard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61CA5037-B76B-418C-B03D-EC5E8FAD5DD5}|DigiCard\\DigiCard.csproj|solutionrelative:digicard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|c:\\users\\alpka\\source\\repos\\digicard\\digiwallet\\controllers\\walletcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|solutionrelative:digiwallet\\controllers\\walletcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|c:\\users\\alpka\\source\\repos\\digicard\\digiwallet\\models\\virtualcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|solutionrelative:digiwallet\\models\\virtualcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|c:\\users\\alpka\\source\\repos\\digicard\\digiwallet\\dtos\\card\\createcardrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|solutionrelative:digiwallet\\dtos\\card\\createcardrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|c:\\users\\alpka\\source\\repos\\digicard\\digiwallet\\dtos\\card\\cardresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|solutionrelative:digiwallet\\dtos\\card\\cardresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|c:\\users\\alpka\\source\\repos\\digicard\\digiwallet\\persistence\\walletdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|solutionrelative:digiwallet\\persistence\\walletdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|c:\\users\\alpka\\source\\repos\\digicard\\digiwallet\\services\\implementations\\walletservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|solutionrelative:digiwallet\\services\\implementations\\walletservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|c:\\users\\alpka\\source\\repos\\digicard\\digiwallet\\dtos\\wallet\\walletresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|solutionrelative:digiwallet\\dtos\\wallet\\walletresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|c:\\users\\alpka\\source\\repos\\digicard\\digiwallet\\models\\wallet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|solutionrelative:digiwallet\\models\\wallet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|c:\\users\\alpka\\source\\repos\\digicard\\digiwallet\\dtos\\wallet\\createwalletrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78A1F52C-16C2-4C5D-8D11-CC901C67F70D}|DigiWallet\\DigiWallet.csproj|solutionrelative:digiwallet\\dtos\\wallet\\createwalletrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 266,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 134,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-05T13:33:03.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20250805121829_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Migrations\\20250805121829_InitialCreate.cs",
+              "RelativeDocumentMoniker": "DigiWallet\\Migrations\\20250805121829_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Migrations\\20250805121829_InitialCreate.cs",
+              "RelativeToolTip": "DigiWallet\\Migrations\\20250805121829_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T12:18:30.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\appsettings.json",
+              "RelativeDocumentMoniker": "DigiWallet\\appsettings.json",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\appsettings.json",
+              "RelativeToolTip": "DigiWallet\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-05T12:14:37.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "DigiWallet\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\appsettings.Development.json",
+              "RelativeToolTip": "DigiWallet\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-05T12:14:36.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "DigiWallet\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "DigiWallet\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-05T12:09:33.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Program.cs",
+              "RelativeDocumentMoniker": "DigiWallet\\Program.cs",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Program.cs",
+              "RelativeToolTip": "DigiWallet\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:52:39.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateCardRequest.cs",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\DTOs\\Card\\CreateCardRequest.cs",
+              "RelativeDocumentMoniker": "DigiWallet\\DTOs\\Card\\CreateCardRequest.cs",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\DTOs\\Card\\CreateCardRequest.cs",
+              "RelativeToolTip": "DigiWallet\\DTOs\\Card\\CreateCardRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:16:12.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WalletController.cs",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Controllers\\WalletController.cs",
+              "RelativeDocumentMoniker": "DigiWallet\\Controllers\\WalletController.cs",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Controllers\\WalletController.cs",
+              "RelativeToolTip": "DigiWallet\\Controllers\\WalletController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwCMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:15:10.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CardService.cs",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Services\\Implementations\\CardService.cs",
+              "RelativeDocumentMoniker": "DigiWallet\\Services\\Implementations\\CardService.cs",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Services\\Implementations\\CardService.cs",
+              "RelativeToolTip": "DigiWallet\\Services\\Implementations\\CardService.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAwwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:16:03.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "VirtualCard.cs",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Models\\VirtualCard.cs",
+              "RelativeDocumentMoniker": "DigiWallet\\Models\\VirtualCard.cs",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Models\\VirtualCard.cs",
+              "RelativeToolTip": "DigiWallet\\Models\\VirtualCard.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwBoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:16:07.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICardService.cs",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Services\\Interfaces\\ICardService.cs",
+              "RelativeDocumentMoniker": "DigiWallet\\Services\\Interfaces\\ICardService.cs",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Services\\Interfaces\\ICardService.cs",
+              "RelativeToolTip": "DigiWallet\\Services\\Interfaces\\ICardService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:16:05.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiCard\\Program.cs",
+              "RelativeDocumentMoniker": "DigiCard\\Program.cs",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiCard\\Program.cs",
+              "RelativeToolTip": "DigiCard\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAmwCgAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:54:18.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IWalletService.cs",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Services\\Interfaces\\IWalletService.cs",
+              "RelativeDocumentMoniker": "DigiWallet\\Services\\Interfaces\\IWalletService.cs",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Services\\Interfaces\\IWalletService.cs",
+              "RelativeToolTip": "DigiWallet\\Services\\Interfaces\\IWalletService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:16:05.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CardResponse.cs",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\DTOs\\Card\\CardResponse.cs",
+              "RelativeDocumentMoniker": "DigiWallet\\DTOs\\Card\\CardResponse.cs",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\DTOs\\Card\\CardResponse.cs",
+              "RelativeToolTip": "DigiWallet\\DTOs\\Card\\CardResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:20:11.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WalletDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Persistence\\WalletDbContext.cs",
+              "RelativeDocumentMoniker": "DigiWallet\\Persistence\\WalletDbContext.cs",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Persistence\\WalletDbContext.cs",
+              "RelativeToolTip": "DigiWallet\\Persistence\\WalletDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:24:04.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "WalletResponse.cs",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\DTOs\\Wallet\\WalletResponse.cs",
+              "RelativeDocumentMoniker": "DigiWallet\\DTOs\\Wallet\\WalletResponse.cs",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\DTOs\\Wallet\\WalletResponse.cs",
+              "RelativeToolTip": "DigiWallet\\DTOs\\Wallet\\WalletResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:18:11.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateWalletRequest.cs",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\DTOs\\Wallet\\CreateWalletRequest.cs",
+              "RelativeDocumentMoniker": "DigiWallet\\DTOs\\Wallet\\CreateWalletRequest.cs",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\DTOs\\Wallet\\CreateWalletRequest.cs",
+              "RelativeToolTip": "DigiWallet\\DTOs\\Wallet\\CreateWalletRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:17:49.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Wallet.cs",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Models\\Wallet.cs",
+              "RelativeDocumentMoniker": "DigiWallet\\Models\\Wallet.cs",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Models\\Wallet.cs",
+              "RelativeToolTip": "DigiWallet\\Models\\Wallet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:16:08.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WalletService.cs",
+              "DocumentMoniker": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Services\\Implementations\\WalletService.cs",
+              "RelativeDocumentMoniker": "DigiWallet\\Services\\Implementations\\WalletService.cs",
+              "ToolTip": "C:\\Users\\alpka\\source\\repos\\DigiCard\\DigiWallet\\Services\\Implementations\\WalletService.cs",
+              "RelativeToolTip": "DigiWallet\\Services\\Implementations\\WalletService.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAcwG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:16:04.073Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# Ignore secrets
+appsettings.Development.json
+appsettings.json
+*.pfx
+*.key
+*.cer
+.env
+
+# Ignore build files
+bin/
+obj/
+*.user
+
+# Ignore Rider/VSCode specific files
+.vscode/
+.idea/
+
+# Others
+*.db
